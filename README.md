@@ -1,16 +1,18 @@
-## Hi there 👋
+# Marco De Camillis
 
-<!--
-**7DecaWeb/7DecaWeb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Grafico broadcast e playout operator, AI Web Developer in formazione presso LABFORWEB / Nerd Academy.
 
-Here are some ideas to get you started:
+## Percorso
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Broadcast e playout televisivo con ClassX LiveBoard, CastaliaCG, Photoshop e After Effects
+- Montaggio e post-produzione con Premiere Pro, Photoshop e After Effects
+- Formazione web: HTML, CSS, JavaScript, Angular, Python, SQL, back-end e API
+- Basi pregresse: Java, MySQL, WordPress
+
+## In corso
+
+Percorso AI Web Developer di sei mesi e oltre 650 ore: sviluppo front-end e back-end, programmazione assistita dall'AI, RAG, database vettoriali e agenti AI.
+
+## Contatti
+
+LinkedIn: https://www.linkedin.com/in/marco-de-camillis/
